@@ -1,0 +1,2 @@
+{"campaign_id": "CMP-EX-001", "name": "Spring Home Refresh", "audience_segment_id": "champions", "objective": "drive_repeat_purchase", "budget_usd": 12000.0, "approver": "Maya Okafor", "start_date": "2026-12-07", "end_date": "2027-01-31", "holdout_pct": 10.0}
+{"campaign_id": "CMP-EX-002", "name": "Win-Back At-Risk", "audience_segment_id": "at_risk", "objective": "win_back", "budget_usd": 8000.0, "approver": "Tom Reyes", "start_date": "2026-12-07", "end_date": "2027-01-15", "holdout_pct": 10.0}

@@ -1,0 +1,5 @@
+{"customer_id": "C-EX-001", "email": "ada@example.com", "region": "Fremont, CA", "last_purchase_days_ago": 12, "purchases_12m": 8, "spend_12m": 1450.0, "category_affinity": "home"}
+{"customer_id": "C-EX-002", "email": "ben@example.com", "region": "Fremont, CA", "last_purchase_days_ago": 45, "purchases_12m": 5, "spend_12m": 620.0, "category_affinity": "apparel"}
+{"customer_id": "C-EX-003", "email": "cora@example.com", "region": "Fremont, CA", "last_purchase_days_ago": 20, "purchases_12m": 1, "spend_12m": 85.0, "category_affinity": "beauty"}
+{"customer_id": "C-EX-004", "email": "dan@example.com", "region": "Fremont, CA", "last_purchase_days_ago": 180, "purchases_12m": 4, "spend_12m": 410.0, "category_affinity": "electronics"}
+{"customer_id": "C-EX-005", "email": "eve@example.com", "region": "Fremont, CA", "last_purchase_days_ago": 90, "purchases_12m": 2, "spend_12m": 120.0, "category_affinity": "grocery"}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-campaign-agent"
+version = "0.1.0"
+description = "Production-grade marketing campaign planner for a fictional demo brand (Fernwood Retail): strict campaign/audience intake, rule-based audience segmentation, channel-mix and budget allocation, creative-brief generation, launch checklists, lift measurement against a fixed holdout, and an explicit named-approver gate for every campaign launch."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.md"]
